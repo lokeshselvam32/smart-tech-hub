@@ -1,0 +1,1527 @@
+{
+  "sth_cart": [],
+  "sth_wishlist": [],
+  "sth_orders": [
+    {
+      "id": "ORD-151161",
+      "timestamp": "2026-03-25T05:39:11.162Z",
+      "items": [
+        {
+          "id": "ram-003",
+          "name": "Kingston Fury Beast 8GB DDR4 3200MHz",
+          "category": "ram",
+          "price": 2100,
+          "stock": 100,
+          "image": "https://imgs.search.brave.com/UrpLhYxGYjSI9M_xRd4Y17qNesLnckz1YqVCMy53mMM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcm9k/dWN0LmhzdGF0aWMu/bmV0LzIwMDAwMDQy/MDM2My9wcm9kdWN0/LzRfNTdkZWU1Y2Iw/MTQ5NDdhZWE3Njdi/NWZmODFmOGE5MTNf/bWFzdGVyLmpwZw",
+          "description": "Reliable performance for any build.",
+          "qty": 1
+        },
+        {
+          "id": "ram-001",
+          "name": "Corsair Vengeance RGB Pro 16GB DDR4 3200MHz",
+          "category": "ram",
+          "price": 4500,
+          "stock": 50,
+          "image": "https://imgs.search.brave.com/jBXvueH1Wtv-Anrln4-pNPOHZqSkjPey5n1Xv0W_zio/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2Nhbi5jby51ay9p/bWFnZXMvcHJvZHVj/dHMveGxhcmdlLzI5/NTI4NTAteGwtYi5q/cGc",
+          "description": "High performance RGB memory.",
+          "qty": 3
+        },
+        {
+          "id": "ram-004",
+          "name": "Adata XPG Spectrix D60G 16GB DDR4 RGB",
+          "category": "ram",
+          "price": 4800,
+          "stock": 30,
+          "image": "https://imgs.search.brave.com/QTYThWxFUPXODKB_exEuqp2V1Y7N9ODw80Su3gXCHHM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2FkYXRh/L3JhbS9heDR1MzIw/MDhnMTZhLWR0NjAv/YXg0dTMyMDA4ZzE2/YS1kdDYwLTEwLTgw/MHg4MDAuanBn",
+          "description": "Diamond-cut design.",
+          "qty": 1
+        }
+      ],
+      "total": 20400,
+      "customer": {
+        "name": "Lokesh S",
+        "email": "admin",
+        "phone": "7200730557",
+        "address": "Apparao ",
+        "pin": "631502"
+      },
+      "paymentMethod": "cod",
+      "date": "2026-03-25T05:39:11.161Z",
+      "status": "Processing"
+    }
+  ],
+  "sth_products": [
+    {
+      "id": "ram-001",
+      "name": "Corsair Vengeance RGB Pro 16GB DDR4 3200MHz",
+      "category": "ram",
+      "price": 4500,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/jBXvueH1Wtv-Anrln4-pNPOHZqSkjPey5n1Xv0W_zio/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2Nhbi5jby51ay9p/bWFnZXMvcHJvZHVj/dHMveGxhcmdlLzI5/NTI4NTAteGwtYi5q/cGc",
+      "description": "High performance RGB memory."
+    },
+    {
+      "id": "ram-002",
+      "name": "G.SKILL Trident Z5 RGB 32GB DDR5 6000MHz",
+      "category": "ram",
+      "price": 12500,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/qvTFStMQVJVqWz517JrMoFYk8Y5N9Muf-SJmpL83TLs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2ctc2tp/bGwvcmFtL2Y1LTYw/MDBqMzAzOGYxNmd4/Mi10ejVuci9mNS02/MDAwajMwMzhmMTZn/eDItdHo1bnItMS04/MDB4ODAwLmpwZw",
+      "description": "Next-gen DDR5 performance."
+    },
+    {
+      "id": "ram-003",
+      "name": "Kingston Fury Beast 8GB DDR4 3200MHz",
+      "category": "ram",
+      "price": 2100,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/UrpLhYxGYjSI9M_xRd4Y17qNesLnckz1YqVCMy53mMM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcm9k/dWN0LmhzdGF0aWMu/bmV0LzIwMDAwMDQy/MDM2My9wcm9kdWN0/LzRfNTdkZWU1Y2Iw/MTQ5NDdhZWE3Njdi/NWZmODFmOGE5MTNf/bWFzdGVyLmpwZw",
+      "description": "Reliable performance for any build."
+    },
+    {
+      "id": "ram-004",
+      "name": "Adata XPG Spectrix D60G 16GB DDR4 RGB",
+      "category": "ram",
+      "price": 4800,
+      "stock": 30,
+      "image": "https://imgs.search.brave.com/deTR78QWenTjZZAKMJEyOrugwpb2UcTUdrvmpJUQnzs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90bGdn/YW1pbmcuYi1jZG4u/bmV0L2ltYWdlL2Nh/Y2hlL2NhdGFsb2cv/cHJvZHVjdHMvUkFN/JTIwL0FEQVRBL2F4/NHUzMjAwMzhnMTZh/LWR0NjAtaW1hZ2Ut/bWFpbi02MDB4NjAw/LTUwMHg1MDAuanBn/LndlYnA",
+      "description": "Diamond-cut design."
+    },
+    {
+      "id": "ram-005",
+      "name": "Crucial RAM 16GB DDR4 3200MHz CL22",
+      "category": "ram",
+      "price": 3500,
+      "stock": 45,
+      "image": "https://imgs.search.brave.com/w4GXQxBppSY0YWgy8kMzDRh8HQd3BJ6mbxEw6fffafA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L21lbW9yeS9jcnVj/aWFsL2N0MTZnNGRm/cmEzMmEvY3QxNmc0/ZGZyYTMyYS1pbWFn/ZS1tYWluLmpwZw",
+      "description": "Standard reliable desktop RAM."
+    },
+    {
+      "id": "ram-006",
+      "name": "TeamGroup T-Force Delta RGB 32GB DDR5",
+      "category": "ram",
+      "price": 11000,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/eSzopvDznP69NkxFH7ps8cBt5sg2_t4i5OPRPQF4EFc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92aXNo/YWxwZXJpcGhlcmFs/cy5jb20vY2RuL3No/b3AvZmlsZXMvNzE4/OUV1RGpBbEwuX1NM/MTUwMC5qcGc_dj0x/NzYyMTcyODk0Jndp/ZHRoPTE0NDU",
+      "description": "Ultra-fast gaming memory."
+    },
+    {
+      "id": "ram-low-1",
+      "name": "Consistent 4GB DDR3 1333MHz Desktop RAM",
+      "category": "ram",
+      "price": 850,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/ROqKtBfjshx02zF5A-hRWwQbngtuCEUw7S7Ju4h00Ck/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW9nbGl4LmNvbS9w/L29CbndtMmtVQ05m/UnAteHhsYXJnZS5q/cGc",
+      "description": "Budget DDR3 memory for older systems."
+    },
+    {
+      "id": "ram-high-1",
+      "name": "Dominator Platinum RGB 64GB DDR5 6400MHz",
+      "category": "ram",
+      "price": 24500,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/b97TbnQzDPyI6T3eVttMmFi5Qhv1HShKib7p054XGK4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vY29tcHV0/ZWNoc3RvcmUuaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjQv/MDIvQ09SU0FJUi1E/b21pbmF0b3ItUGxh/dGludW0tUkdCLTY0/R0ItMi14LTMyR0It/Mjg4LVBpbi1QQy1S/QU0tRERSNS02MDAw/LVBDNS00ODAwMC1E/ZXNrdG9wLU1lbW9y/eS1Nb2RlbC5qcGc_/Zml0PTYwMCw2MDAm/c3NsPTE",
+      "description": "The pinnacle of DDR5 luxury."
+    },
+    {
+      "id": "ssd-001",
+      "name": "Samsung 980 PRO 1TB NVMe Gen4 SSD",
+      "category": "internal-storage",
+      "price": 8999,
+      "stock": 30,
+      "image": "https://imgs.search.brave.com/VeSdMJHEgIQ2YQQ8WfB5XvwOpK_7RrWTRYwiG9EG_bg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3NzZC9zYW1zdW5n/L216LXY4cDF0MGJ3/L216LXY4cDF0MGJ3/LWltYWdlLW1haW4u/anBn",
+      "description": "Blazing fast Gen4 NVMe."
+    },
+    {
+      "id": "hdd-001",
+      "name": "Seagate Barracuda 2TB 7200RPM HDD",
+      "category": "internal-storage",
+      "price": 4200,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/NN1tXH06CqudAPFraWHTYxXNKqYgvJ3-964LI36lfjY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvU0VBR0FURS0y/VEItNzIwMC1SUE0t/QmFycmFjdWRhLURl/c2t0b3AtSW50ZXJu/YWwtSGFyZC1Ecml2/ZS1TVDIwMDBETTAw/Ni00LTEud2VicA",
+      "description": "Reliable high-capacity storage."
+    },
+    {
+      "id": "ssd-002",
+      "name": "WD Black SN850X 2TB NVMe SSD",
+      "category": "internal-storage",
+      "price": 15500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/cdsNrc8gFapa0EDRkO7JfgT17I9bhsIfroRBJyvk-BA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pdGdh/ZGdldHNvbmxpbmUu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDIzLzAxL1dELUJs/YWNrLVNOODUwWC1O/Vk1lLVNTRC1JbnRl/cm5hbC1TdG9yYWdl/LTIuanBnLndlYnA",
+      "description": "Top-tier gaming storage."
+    },
+    {
+      "id": "ssd-003",
+      "name": "Crucial P3 500GB NVMe SSD",
+      "category": "internal-storage",
+      "price": 3200,
+      "stock": 80,
+      "image": "https://imgs.search.brave.com/kxLSgHzV9pBIwvGauWqoalkxR0oWNORPK8puKPEj5l0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92aXNo/YWxwZXJpcGhlcmFs/cy5jb20vY2RuL3No/b3AvZmlsZXMvNTFu/blpfY3ppWUwuX1NM/MTA4MF84NzQ5Mjk3/YS1jNjNlLTRmODkt/OTQ0NS04MGEwZmNk/NjE5MDguanBnP3Y9/MTc2MjIzNjAzNiZ3/aWR0aD0xNDQ1",
+      "description": "Budget friendly NVMe speed."
+    },
+    {
+      "id": "hdd-002",
+      "name": "WD Blue 4TB Desktop HDD",
+      "category": "internal-storage",
+      "price": 8500,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/tqSNFGIooTXlJfMG_UWZ5tdC36MgxBYc3GwKVV2s91I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L3dkJTIw/L2hkZC93ZDQwZXph/eC93ZDQwZXpheC0x/LTU1MHg1NTAuanBn",
+      "description": "Massive storage for creators."
+    },
+    {
+      "id": "ssd-004",
+      "name": "Kingston NV2 2TB NVMe Gen4",
+      "category": "internal-storage",
+      "price": 9500,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/LapzdPRkjHNuJfjdf1iEHBh78WbstqSCRYG6jRxbrmE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YnJhaW50ZWNocGMu/aW4vY2RuL3Nob3Av/ZmlsZXMvS2luZ3N0/b24tMlRCLU5WMl9y/ZXN1bHQuanBnP3Y9/MTc2MjQ5NDU3MiZ3/aWR0aD0xNDQ1",
+      "description": "Gen4 speed at Gen3 prices."
+    },
+    {
+      "id": "ssd-005",
+      "name": "Samsung 870 EVO 1TB SATA SSD",
+      "category": "internal-storage",
+      "price": 7200,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/sKxRJKlzc7u1EV6GpOIjtD4K6VtKgQDkO14v_fpkZ0U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9zYW1zdW5n/Xzg3MF8xdGJfc3Nk/X2Zyb21fdG9zdGVj/aC5pbl9tYWluMi5q/cGc_dj0xNjYzOTIy/NjY5JndpZHRoPTE0/NDU",
+      "description": "The industry standard SATA SSD."
+    },
+    {
+      "id": "ssd-low-1",
+      "name": "Consistent 120GB SATA SSD",
+      "category": "internal-storage",
+      "price": 999,
+      "stock": 150,
+      "image": "https://imgs.search.brave.com/GyEoGQNVIbdmQM9uv1R60zeCkhK4gZUNOYY8UIrUvvA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly81Lmlt/aW1nLmNvbS9kYXRh/NS9TRUxMRVIvRGVm/YXVsdC8yMDIzLzEx/LzM1ODMwMDY1NS9Z/Sy9LVi9MQS8xOTYw/MDg5OTUvMTI4Z2It/bS0yLWNvbnNpc3Rl/bnQtc2F0YS1yYW0t/MTAwMHgxMDAwLmpw/Zw",
+      "description": "Super affordable OS drive."
+    },
+    {
+      "id": "ssd-high-1",
+      "name": "Sabrent Rocket 4 Plus 8TB NVMe SSD",
+      "category": "internal-storage",
+      "price": 98000,
+      "stock": 2,
+      "image": "https://imgs.search.brave.com/rK46pruTN_0sIfh2K3bKiiFKpBbJfSX61ijJd7-ioGo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9vbmx5/c3NkLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNS8wNy9T/YWJyZW50LTRUQi1S/b2NrZXQtNC1QTFVT/LU5WTWUtNC4wLUdl/bjQtUENJZS1NLjIt/SW50ZXJuYWwtU1NE/LVNCLVJLVDRQLTRU/Qi0xLmpwZw",
+      "description": "Massive 8TB of Gen4 speed."
+    },
+    {
+      "id": "gpu-001",
+      "name": "ASUS ROG Strix GeForce RTX 4070 Ti 12GB",
+      "category": "gpu",
+      "price": 82000,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/iQHpudmIWE1oZY0H5mj4b-J74caehlQCsNjATWdB6bI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi5wY2NvbXBvbmVu/dGVzLmNvbS93LTUz/MC01MzAvYXJ0aWNs/ZXMvMTA2NS8xMDY1/MjM1OS81NzE1LWFz/dXMtcm9nLXN0cml4/LWdlZm9yY2UtcnR4/LTQwNzAtdGktb2Mt/MTJnYi1nZGRyNngt/Y2FyYWN0ZXJpc3Rp/Y2FzLmpwZw",
+      "description": "Ultimate cooling and performance."
+    },
+    {
+      "id": "gpu-002",
+      "name": "Sapphire PULSE AMD Radeon RX 7800 XT 16GB",
+      "category": "gpu",
+      "price": 54000,
+      "stock": 12,
+      "image": "https://imgs.search.brave.com/Plx_-xlq4pE5ENO2BV1fiwc39JjLEYlEOTsDq-bGuCA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5sZGxjLmNvbS9y/NzA1L2xkL3Byb2R1/Y3RzLzAwLzA2LzA2/LzE2L0xEMDAwNjA2/MTY2MC5qcGc",
+      "description": "1440p gaming leader."
+    },
+    {
+      "id": "gpu-003",
+      "name": "Zotac Gaming GeForce RTX 3060 12GB",
+      "category": "gpu",
+      "price": 25500,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/IaHABaZ3T-m_YpWRUNZvVu3Rx-uM3ayAa9dgOxp_uIw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvWk9UQUMtR0FN/SU5HLUdlRm9yY2Ut/UlRYLTMwNjAtVHdp/bi1FZGdlLTQtMS53/ZWJw",
+      "description": "Best value for ray tracing."
+    },
+    {
+      "id": "gpu-004",
+      "name": "Gigabyte GeForce RTX 4090 Gaming OC 24GB",
+      "category": "gpu",
+      "price": 175000,
+      "stock": 3,
+      "image": "https://imgs.search.brave.com/VIEf0jVGxyDePqt6N5-3ILHjvNgPQP1-4buqh7S7qE8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/b3ZlcmNsb2NrZXJz/LmNvLnVrL2ltYWdl/cy9HWC0xRkMtR0kv/NjY0YjM5ODIxMWZl/NDgxNjNmOGRiMTU0/ZGRlNmQ4MDAuanBn",
+      "description": "The most powerful GPU ever."
+    },
+    {
+      "id": "gpu-005",
+      "name": "MSI Radeon RX 6600 Mech 2X 8GB",
+      "category": "gpu",
+      "price": 19999,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/Se-a81yA_rVgC9M4x4qoxYPkMJIL-On3xYUM9VuxLYU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zY2xn/YW1pbmcuaW4vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMTIv/TVNJLVJBREVPTi1S/WC02NjAwLU1FQ0gt/MlgtOEctR0REUjYt/MS0xLndlYnA",
+      "description": "Great 1080p efficiency."
+    },
+    {
+      "id": "gpu-006",
+      "name": "EVGA GeForce RTX 3080 FTW3 Ultra 10GB",
+      "category": "gpu",
+      "price": 65000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/0i9yKF6Rgnj_xMuLp3xg4N9rX2UE5RNeB3h7Mmp0VBM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTE4Z1FlSXV0aVMu/anBn",
+      "description": "Iconic cooling design."
+    },
+    {
+      "id": "gpu-007",
+      "name": "PowerColor Hellhound Radeon RX 7900 XTX",
+      "category": "gpu",
+      "price": 92000,
+      "stock": 7,
+      "image": "https://imgs.search.brave.com/27y_9dMQhfqlzv_PqDvsXv2E7l2YTyJJA7naPvBEFbs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9maWxl/cy5wY2Nhc2VnZWFy/LmNvbS9Vc2VyRmls/ZXMvUlg3OTAwWFRY/LTI0Ry1MLU9DLXBv/d2VyY29sb3ItcmFk/ZW9uLXJ4LTc5MDAt/eHR4LWhlbGxob3Vu/ZC1vYy0yNGdiLXBy/b2R1Y3Q0LmpwZw",
+      "description": "AMD flagship performance."
+    },
+    {
+      "id": "gpu-low-1",
+      "name": "NVIDIA GeForce GT 710 2GB DDR3",
+      "category": "gpu",
+      "price": 3500,
+      "stock": 80,
+      "image": "https://imgs.search.brave.com/oczhC7jUYU1D-WnSZMOrhHrk4ApJYzRHfQOtmScV9DM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzFHSWlUcXNoQUwu/anBn",
+      "description": "Basic display output card."
+    },
+    {
+      "id": "gpu-high-1",
+      "name": "MSI GeForce RTX 4090 SUPRIM LIQUID X",
+      "category": "gpu",
+      "price": 195000,
+      "stock": 2,
+      "image": "https://imgs.search.brave.com/UbdYWIYRI234b7_XTIFseVrFAVVEOWJ76z-03GvpZjg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvTXNpLUdlRm9y/Y2UtUlRYLTQwOTAt/U3VwcmltLUxpcXVp/ZC1YLTI0Ry1HcmFw/aGljcy1DYXJkLTIt/MS53ZWJw",
+      "description": "Hybrid cooled flagship."
+    },
+    {
+      "id": "cpu-001",
+      "name": "Intel Core i5-13600K 13th Gen",
+      "category": "cpu-intel",
+      "price": 28500,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/dnm81nd0uoWT2WJyQvByYl5XOrQdJsYX8bU-HNZqnmk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9JbnRlbDEz/dGhHZW5pNS0xMzYw/MEtEZXNrdG9wUHJv/Y2Vzc29yLXRwc3Rl/Y2guaW4tMDEuanBn/P3Y9MTY2Nzc5ODk2/NSZ3aWR0aD0xNDQ1",
+      "description": "King of mid-range gaming."
+    },
+    {
+      "id": "cpu-003",
+      "name": "Intel Core i9-14900K 14th Gen",
+      "category": "cpu-intel",
+      "price": 55000,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/YT1zKc-3wDZKOAIo7gDf8dqlqa9X03x18m25ckLtopA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDFWTHJFajVRK0wu/anBn",
+      "description": "Peak multi-core power."
+    },
+    {
+      "id": "cpu-004",
+      "name": "Intel Core i3-12100F 12th Gen",
+      "category": "cpu-intel",
+      "price": 8500,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/tHFWJsy7iGGUaQMB5AqGO1a_6nuFQ7Gde4oUAyBJe8A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3Byb2Nlc3Nvci9p/bnRlbC9ieDgwNzE1/MTIxMDBmL2ludGVs/LTEydGgtZ2VuLWkz/LTEyMTAwZi1ieDgw/NzE1MTIxMDBmLWlt/YWdlLTAxLmpwZw",
+      "description": "Best quad-core CPU."
+    },
+    {
+      "id": "cpu-007",
+      "name": "Intel Core i7-14700K 14th Gen",
+      "category": "cpu-intel",
+      "price": 42000,
+      "stock": 18,
+      "image": "https://imgs.search.brave.com/Wbt4TUGV0IXYQkvCtjowVkOMY5vFQ7Tbu-izFYmKSb0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3Byb2Nlc3Nvci9p/bnRlbC9pNy0xNDcw/MGsvaTctMTQ3MDBr/LWltYWdlLTEuanBn",
+      "description": "Extra E-cores for creators."
+    },
+    {
+      "id": "cpu-008",
+      "name": "Intel Core i5-12400F 12th Gen",
+      "category": "cpu-intel",
+      "price": 13500,
+      "stock": 35,
+      "image": "https://imgs.search.brave.com/pwXLk9cNusA3tidPS6gpkTZVDqDzUb8VtD-Y2izBDI4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9JbnRlbDEy/dGhHZW5pNS0xMjQw/MEZEZXNrdG9wUHJv/Y2Vzc29yLWZyb210/cHN0ZWNoLmluLTAx/LmpwZz92PTE2NDU2/MTg2MzEmd2lkdGg9/MTQ0NQ",
+      "description": "The value champion."
+    },
+    {
+      "id": "cpu-002",
+      "name": "AMD Ryzen 7 7800X3D Gaming Processor",
+      "category": "cpu-amd",
+      "price": 36000,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/0akdtmOIPwG-VYSlLWFGj0EpfZP0kSNA_8x5PLPVns8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvQW1kLVJ5emVu/LTctNzgwMFgzRC1H/YW1pbmctUHJvY2Vz/c29yLTEtMS53ZWJw",
+      "description": "Fastest gaming CPU available."
+    },
+    {
+      "id": "cpu-005",
+      "name": "AMD Ryzen 5 7600X",
+      "category": "cpu-amd",
+      "price": 21500,
+      "stock": 30,
+      "image": "https://imgs.search.brave.com/n77rSy34-0Rzes-hu3-UHi1gCN6d5DCxxVZ5nQDTz_0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9BTURfUnl6/ZW5fNV83NjAwWF9E/ZXNrdG9wX1Byb2Nl/c3Nvcl9Gcm9tX1RQ/U1RlY2hfMDEuanBn/P3Y9MTY2NDQ1MTQx/MiZ3aWR0aD0xNDQ1",
+      "description": "Strong entry into AM5."
+    },
+    {
+      "id": "cpu-006",
+      "name": "AMD Ryzen 9 7950X3D",
+      "category": "cpu-amd",
+      "price": 62000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/4GtPExczfyxhEChDmU2__pH9bYkVZbTMLqMZ39JAiwI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvQW1kLVJ5emVu/LTktNzk1MFgzRC1H/YW1pbmctUHJvY2Vz/c29yLTEtMS53ZWJw",
+      "description": "Unmatched mixed performance."
+    },
+    {
+      "id": "cpu-009",
+      "name": "AMD Ryzen 5 5600X",
+      "category": "cpu-amd",
+      "price": 14500,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/lgj9EqpfX8rcSKdTzvY2KZe6xd7bp8xlgHM2o3d0JMc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3Byb2Nlc3Nvci9h/bWQvMTAwLTEwMDAw/MDA2NWJveC8xMDAt/MTAwMDAwMDY1Ym94/LWltYWdlLW1haW4u/anBn",
+      "description": "Still great for budget builds."
+    },
+    {
+      "id": "cpu-010",
+      "name": "AMD Ryzen 7 5700X",
+      "category": "cpu-amd",
+      "price": 18000,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/Tanc6NyR-g4t2lXq_ubh1nnuZlVi5JUAw483mHYgKLA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9vYXNp/c2l0c3RvcmUuaW4v/aW1hZ2UvY2FjaGUv/Y2F0YWxvZy9jZG5f/aW1hZ2VzLzIwLDg3/LDg4LzE5NS8xOTUt/My02MDB4NjkxLndl/YnA",
+      "description": "Efficient 8-core power."
+    },
+    {
+      "id": "cpu-low-1",
+      "name": "Intel Pentium Gold G6405 4.1 GHz",
+      "category": "cpu-intel",
+      "price": 5400,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/prmJAWTO81TmioCkvHPVPG5rO1X1AanLW_zpZ_U9tzQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvSU5URUwtUEVO/VElVTS1HT0xELUc2/NDA1LVBST0NFU1NP/Ui00TS1DQUNIRS00/MTAtR0haLTEtMS53/ZWJw",
+      "description": "Solid dual-core for office work."
+    },
+    {
+      "id": "cpu-low-2",
+      "name": "AMD Athlon 3000G with Radeon Graphics",
+      "category": "cpu-amd",
+      "price": 4800,
+      "stock": 35,
+      "image": "https://imgs.search.brave.com/1i9KU00thmrv9aRNMwvSP1L7w0JEz8N7TGbWJsVGxFU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjFUSGM5RExNQ0wu/anBn",
+      "description": "Ideal for budget home PCs."
+    },
+    {
+      "id": "cpu-high-1",
+      "name": "Intel Core i9-14900KS Special Edition",
+      "category": "cpu-intel",
+      "price": 68000,
+      "stock": 4,
+      "image": "https://imgs.search.brave.com/YT1zKc-3wDZKOAIo7gDf8dqlqa9X03x18m25ckLtopA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDFWTHJFajVRK0wu/anBn",
+      "description": "The absolute fastest Intel desktop CPU."
+    },
+    {
+      "id": "mobo-001",
+      "name": "MSI MAG B760 Tomahawk WiFi DDR4",
+      "category": "motherboard",
+      "price": 18500,
+      "stock": 18,
+      "image": "https://imgs.search.brave.com/iT9UbmEwNwVcCfQIPjBV9Mtbh7_oCbAza07_a7F5zBo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvTXNpLU1hZy1C/NzYwLVRvbWFoYXdr/LVdpZmktTW90aGVy/Ym9hcmQtMi0xLndl/YnA",
+      "description": "Solid B760 platform."
+    },
+    {
+      "id": "mobo-002",
+      "name": "ASUS ROG Crosshair X670E Hero",
+      "category": "motherboard",
+      "price": 65000,
+      "stock": 4,
+      "image": "https://imgs.search.brave.com/2Usnf95EuPCIXGfYd9GrLFrxOXcDyKQetaiYedxkwjI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8xMC9BU1VT/LVJPRy1DUk9TU0hB/SVItWDY3MEUtSEVS/Ty0yLmpwZw",
+      "description": "Premium AM5 features."
+    },
+    {
+      "id": "mobo-003",
+      "name": "Gigabyte B650 Gaming X AX",
+      "category": "motherboard",
+      "price": 16500,
+      "stock": 22,
+      "image": "https://imgs.search.brave.com/wZfbyGN7pPRA3dSaY5lyphDI0-Dli0uMO9k1G_MDY_k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8xMi9naWdh/Ynl0ZS1iNjUwLWdh/bWluZy14LWF4LTAx/LW1pbi5qcGc",
+      "description": "Everything you need for B650."
+    },
+    {
+      "id": "mobo-004",
+      "name": "ASRock Z790 Steel Legend WiFi",
+      "category": "motherboard",
+      "price": 23500,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/NRN5IYKvx180xktmSmghjYEUY_mG6ZVeLcxhCxQu7_c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuY2Nsb25saW5l/LmNvbS9pbWFnZXMv/YXZhbnRlL1o3OTAt/U3RlZWwtTGVnZW5k/LVdpRmlfYm94Lmpw/Zz93aWR0aD02MzYm/aGVpZ2h0PTYzNg",
+      "description": "Stunning white design."
+    },
+    {
+      "id": "mobo-005",
+      "name": "MSI PRO Z790-P WIFI DDR4",
+      "category": "motherboard",
+      "price": 20500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/g55mqjvDxuh9LQnnh2zuKmHxt3KlmsqphWJx8-DZUbg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L21vdGhlcmJvYXJk/L21zaS9wcm8tejc5/MC1wLXdpZmktZGRy/NC9wcm8tejc5MC1w/LXdpZmktZGRyNC1p/bWFnZS0wMy5qcGc",
+      "description": "High-speed professional board."
+    },
+    {
+      "id": "smps-001",
+      "name": "Deepcool PM750D 750W 80+ Gold",
+      "category": "smps",
+      "price": 6500,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/WPHlptG9OXov5INvoZwC8kqrDUi8PmvZ8Fv7d8t50Y0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bW9keGNvbXB1dGVy/cy5jb20vbW9keC8x/NzUzNzA0NzQzNjc0/LURlZXBjb29sLVBN/NzUwRC04MC1QbHVz/LUdvbGQtU01QUy53/ZWJw",
+      "description": "Reliable Gold performance."
+    },
+    {
+      "id": "smps-002",
+      "name": "Corsair RM850e 850W Fully Modular",
+      "category": "smps",
+      "price": 10500,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/AbFTwQiD6cs5TmTt183RQ9ViPCIF2KxGmlVRbZ-xE2w/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zY2xn/YW1pbmcuaW4vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMTIv/Q29yc2Fpci1STTg1/MFgtODUwLVdhdHRz/LUZ1bGx5LU1vZHVs/YXItUG93ZXItU3Vw/cGx5LTEtMS53ZWJw",
+      "description": "Modern ATX 3.0 ready."
+    },
+    {
+      "id": "smps-003",
+      "name": "EVGA SuperNOVA 1000 G6 1000W",
+      "category": "smps",
+      "price": 16500,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/-7ZMscjURpA-6i9-226q4KdP7pxSTOCuYBTbNST7T2A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pNS53/YWxtYXJ0aW1hZ2Vz/LmNvbS9zZW8vRVZH/QS1TdXBlck5PVkEt/MTAwMC1HNi04MC1Q/bHVzLUdvbGQtMTAw/MFctRnVsbHktTW9k/dWxhci1FY28tTW9k/ZS1GREItRmFuLTEw/MC1KYXBhbmVzZS1D/YXBhY2l0b3JzLTEw/LVllYXItV2FycmFu/dHktSW5jbHVkZXMt/UG93ZXItU2VsZi1U/ZXN0ZXItQ29tcGFj/dF80YzYxMjk4Yy05/ODkxLTRiZTgtYjc4/MS03Y2E4YWM5N2Mx/NjMuMWZkMWEyZTZm/ZGM0MmVmYzM1ZGVl/NWIwYjM3ODkyZDgu/anBlZz9vZG5IZWln/aHQ9NTczJm9kbldp/ZHRoPTU3MyZvZG5C/Zz1GRkZGRkY",
+      "description": "High wattage for big GPUs."
+    },
+    {
+      "id": "smps-004",
+      "name": "Cooler Master MWE 550 Bronze V2",
+      "category": "smps",
+      "price": 3800,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/8coX2GdJQOnu7Cuub99v2_jcGwzptQJAJYsCdMSdTVs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pN3Nv/bHV0aW9ucy5pbi93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyMS8w/OS9Db29sZXItTWFz/dGVyLU1XRS01NTAt/QlJPTlpFLVYyLTgw/LVBMVVMtQlJPTlpF/LmpwZz94NzIxNTg",
+      "description": "Perfect for entry builds."
+    },
+    {
+      "id": "smps-low-1",
+      "name": "Consistent 450W Standard PSU",
+      "category": "smps",
+      "price": 1200,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/YfoCXtxlowqaQO8jMzzQoWW-vkVcRsQ8QxAI-gUVdOk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92bGVi/YXphYXIuaW4vaW1h/Z2UvY2FjaGUvY2F0/YWxvZy8vQjA4REs3/WVBYNC9Db3JzYWly/LVZTNDUwLTQ1MC1X/YXR0LVBvd2VyLVN1/cHBseS1CMDhESzdZ/UFg0LTItNTAweDUw/MC5qcGc",
+      "description": "Basic power for office PCs."
+    },
+    {
+      "id": "smps-high-1",
+      "name": "ASUS ROG Thor 1600W Titanium",
+      "category": "smps",
+      "price": 42000,
+      "stock": 3,
+      "image": "https://imgs.search.brave.com/Zn-mUThaWBRxLe8NA1iKV3tGqPE1JxO_WnHz9o5aDcA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/ODFTd0F3SzA5Vkwu/anBn",
+      "description": "World's quietest 1600W PSU."
+    },
+    {
+      "id": "cool-001",
+      "name": "DeepCool AK620 Digital CPU Air Cooler",
+      "category": "cooler",
+      "price": 5800,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/KhD_odrO0frYzRWsQlif_olLwOkcoQYxy7W6-fBaYAc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vY29tcHV0/ZWNoc3RvcmUuaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDkvREVFUENPT0wt/QUs2MjAtRElHSVRB/TC1TRS1XSC1DUFUt/QWlyLUNvb2xlci00/LmpwZz9maXQ9NjAw/LDYwMCZzc2w9MQ",
+      "description": "Air cooler with temp display."
+    },
+    {
+      "id": "cool-002",
+      "name": "NZXT Kraken 360 RGB AIO Cooler",
+      "category": "cooler",
+      "price": 17500,
+      "stock": 12,
+      "image": "https://imgs.search.brave.com/UvGxflw2-eCy7WIaGGHyPZz07s9O4VzEFdyS7Ean4b8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L2NwdSUyMGNvb2xl/ci9uenh0L3JsLWty/MzYwLXcxL3JsLWty/MzYwLXcxLWltYWdl/LW1haW4uanBn",
+      "description": "Stunning RGB liquid cooling."
+    },
+    {
+      "id": "cool-003",
+      "name": "Noctua NH-D15 chromax.black",
+      "category": "cooler",
+      "price": 9500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/vpjj7rdIMoPIBqCx_r9Og44Y0Uh0UT2VIPpoXyCoOt8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L25vY3R1/YS9jcHUtY29vbGVy/L25oLWQxNS1jaC1i/ay9uaC1kMTUtY2gt/YmstMi01NTB4NTUw/LmpwZw",
+      "description": "The legend of air cooling."
+    },
+    {
+      "id": "cool-004",
+      "name": "Arctic Liquid Freezer II 240",
+      "category": "cooler",
+      "price": 8200,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/jLAxlr0ucKUHqHNVDFeFkwI2gG-eNP3lG5wvdSAl4g8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9BcmN0aWNM/aXF1aWRGcmVlemVy/SUkyNDBBLVJHQkFJ/T0xpcXVpZENvb2xl/ci1Gcm9tVFBTVGVj/aC0wMS5qcGc_dj0x/NjM4Mjc4OTgxJndp/ZHRoPTE0NDU",
+      "description": "Top tier cooling performance."
+    },
+    {
+      "id": "cool-005",
+      "name": "Cooler Master Hyper 212 RGB Black",
+      "category": "cooler",
+      "price": 3200,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/e6x-CpUO7PLFiBBFex50qT6D_Ykx5t6_CFU4NLPwqfQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtbmEuc3NsLWlt/YWdlcy1hbWF6b24u/Y29tL2ltYWdlcy9J/LzcxWHhFRkl3TGhM/LmpwZw",
+      "description": "The classic refined."
+    },
+    {
+      "id": "cool-low-1",
+      "name": "Deepcool Alta 9 Entry Level Cooler",
+      "category": "cooler",
+      "price": 450,
+      "stock": 80,
+      "image": "https://imgs.search.brave.com/Lyjjrli_s9h1yM8N2nEowQHX4hKDdbtGbOWOn5lsgO4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9nbG9i/YWxpcmFxLm5ldC9j/ZG4vc2hvcC9wcm9k/dWN0cy8xX2FhYWJm/YmFmLWZkZmQtNDQ4/YS1hODM1LWRjZjAx/YmQ2NDZjOS5wbmc_/dj0xNjY4OTI2Mzky/JndpZHRoPTEwODA",
+      "description": "Cheap and functional CPU fan."
+    },
+    {
+      "id": "case-001",
+      "name": "Lian Li PC-O11 Dynamic EVO",
+      "category": "case",
+      "price": 14500,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/kNE_uF_v4mk9POam-6MeYX5dTPBPRdwnB8Ql2m9KAmQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2xpYW4t/bGkvY2FiaW5ldC9n/OTktbzExZGV4bC14/LWluL2c5OS1vMTFk/ZXhsLXgtaW4tMi01/NTB4NTUwLmpwZw",
+      "description": "The ultimate builder case."
+    },
+    {
+      "id": "case-002",
+      "name": "NZXT H5 Flow Compact Tower",
+      "category": "case",
+      "price": 8500,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/9GEBPM8VK0bvmyV_PLeGPKP6rchApuiN3Hu8MH17wxc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9OWlhUX0g1/X0Zsb3dfTWlkLVRv/d2VyX0NhYmluZXRf/V2hpdGVfRnJvbV9U/UFNUZWNoXzA2Lmpw/Zz92PTE2NzUzMzI2/NDYmd2lkdGg9MTQ0/NQ",
+      "description": "Excellent airflow and design."
+    },
+    {
+      "id": "case-003",
+      "name": "Corsair 4000D Airflow Tempered Glass",
+      "category": "case",
+      "price": 7800,
+      "stock": 30,
+      "image": "https://imgs.search.brave.com/ebU-lfjM8T9DyOfjnGFyS6S_6uyuS335S4ngx22wwgo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5sZGxjLmNvbS9y/NzA1L2xkL3Byb2R1/Y3RzLzAwLzA1Lzcz/LzMwL0xEMDAwNTcz/MzA0M18xLmpwZw",
+      "description": "Clean lines, great thermals."
+    },
+    {
+      "id": "case-004",
+      "name": "Fractal Design North Charcoal Black",
+      "category": "case",
+      "price": 13000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/SJDv4gZNAIYKxSUuIEUKDhggCEdRmKAnqfVNI_TNpYw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L2NhYmluZXQvZnJh/Y3RhbC9mZC1jLW5v/cjFjLTAyL2ZkLWMt/bm9yMWMtMDItaW1h/Z2UtMzAuanBn",
+      "description": "Wood front panel aesthetic."
+    },
+    {
+      "id": "case-low-1",
+      "name": "Consistent Budget ATX Cabinet",
+      "category": "case",
+      "price": 1800,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/xQCAZKLvDEEHw2uZR-IFoS2AFMJMjF3IGQnO78UkSXo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zaG9w/LmNvbnNpc3RlbnQu/aW4vY2RuL3Nob3Av/ZmlsZXMvSW5mZXJu/b180MzIyMWQ1OS02/NTMzLTRlYTgtYjk5/Ni1iZjgyNTM3ZWVj/NDQucG5nP3Y9MTc2/MzgwNTUwOSZ3aWR0/aD04MDA",
+      "description": "Simple office style cabinet."
+    },
+    {
+      "id": "case-high-1",
+      "name": "Cooler Master HAF 700 EVO",
+      "category": "case",
+      "price": 48000,
+      "stock": 2,
+      "image": "https://imgs.search.brave.com/7sIQrZZjgqv_KR_8wDXARIksjCcuhfNLEjb3j3WgzZY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTFzQlpDanlSVEwu/anBn",
+      "description": "The high airflow flagship."
+    },
+    {
+      "id": "mon-001",
+      "name": "LG Ultragear 27GN800 27\" 1440p 144Hz",
+      "category": "monitor",
+      "price": 23000,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/lCZsC1eEp4OcNoxRjHFkLPYECNLrhDDv-ZgjjVO1B1A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDFNaUVMSjJ6YUwu/anBn",
+      "description": "Crisp QHD IPS display."
+    },
+    {
+      "id": "mon-002",
+      "name": "Samsung Odyssey G7 32\" 240Hz",
+      "category": "monitor",
+      "price": 45000,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/354vEMGeiohkpA4vBM4YCqGrvlfUmS099oYVsaOD8k0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/b3ZlcmNsb2NrZXJz/LmNvLnVrL2ltYWdl/cy9NTy0yNDYtU0Ev/YmNhNzIxZmRjMmEz/ZjQ0Nzc4MDFjMmEw/YmI3YjA2YTQuanBn",
+      "description": "Ultimate curved immersion."
+    },
+    {
+      "id": "mon-003",
+      "name": "Gigabyte M27Q 27\" 170Hz KVM",
+      "category": "monitor",
+      "price": 26500,
+      "stock": 12,
+      "image": "https://imgs.search.brave.com/XhoFMPOWTw7TyA4NUYlHC52HhqF-hUh0cpv-HwINKgI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jY2lt/ZzEuY2FuYWRhY29t/cHV0ZXJzLmNvbS9Q/cm9kdWN0cy84MDB4/ODAwLzI5Ny8xNzAv/MTgyODc1LzgzODIx/LmpwZw",
+      "description": "Built-in KVM for two PCs."
+    },
+    {
+      "id": "mon-004",
+      "name": "BenQ ZOWIE XL2546K 24.5\" 240Hz",
+      "category": "monitor",
+      "price": 38000,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/fvVt_svSzcZkjDhbFYuyrUNHwcysQ85leJA-_FeWkxQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hbXBy/by5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8xMC9CZW5R/LVpvd2llLVhMMjU0/NkstMS0yLnBuZw",
+      "description": "The esports standard."
+    },
+    {
+      "id": "mon-005",
+      "name": "ASUS TUF VG249Q1A 24\" 165Hz",
+      "category": "monitor",
+      "price": 13500,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/NZgp8Bllu286ibnpb9WEdFvIY3rRqOi5zmMaNH2vfv0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtbmEuc3NsLWlt/YWdlcy1hbWF6b24u/Y29tL2ltYWdlcy9J/LzcxVmxFMDNtVWNM/LmpwZw",
+      "description": "Budget IPS gaming king."
+    },
+    {
+      "id": "mon-low-1",
+      "name": "Consistent 15.4\" Office Monitor",
+      "category": "monitor",
+      "price": 3200,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/EOnBYSRCsWewDWRVpKNJ0fbAd6yLb_XQyaU_Qz3x6jk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzFJMEtRbWNZQkwu/anBn",
+      "description": "Compact display for simple tasks."
+    },
+    {
+      "id": "mon-high-1",
+      "name": "ASUS ROG Swift OLED PG42UQ 42\"",
+      "category": "monitor",
+      "price": 125000,
+      "stock": 3,
+      "image": "https://imgs.search.brave.com/Nlm0z1Aj7Q5APECLbnuaV22KOm0lJSINihcNl1qI-AM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9uYXRp/b25hbHBjLmluL2lt/YWdlL2NhY2hlL2Nh/dGFsb2cvcHJvZHVj/dC9Nb25pdG9yL0FT/VVMvUk9HLVN3aWZ0/LU9MRUQvUEc0MlVR/LzEtNTYweDU2MC5q/cGcud2VicA",
+      "description": "The ultimate OLED gaming display."
+    },
+    {
+      "id": "net-001",
+      "name": "TP-Link Archer AX55 WiFi 6 Router",
+      "category": "networking",
+      "price": 6500,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/exymRj06HXlRVYXs1WkNGJbcC_uqk6YYOenc2DXVd38/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzFxNnJ6Ry1lV0wu/anBn",
+      "description": "Next-gen WiFi 6 speeds."
+    },
+    {
+      "id": "net-002",
+      "name": "ASUS RT-AX88U Pro Dual Band WiFi 6",
+      "category": "networking",
+      "price": 22000,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/NHoOOT7MW5sKZhScVYf9GCxGfgDurVrQMu4XmWGig7U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjFncGJFc1BZNEwu/anBn",
+      "description": "Ultimate gaming router."
+    },
+    {
+      "id": "net-003",
+      "name": "Netgear Nighthawk M6 Pro Mobile",
+      "category": "networking",
+      "price": 75000,
+      "stock": 3,
+      "image": "https://imgs.search.brave.com/UES0O27iiwLCJb3escHQgZ42Z9J65IvTKQF2pXym9QA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bmV0Z2Vhci5jb20v/YXUvbWVkaWEvbTYt/cHJvLXRlbHN0cmFf/dGNtMTU5LTEzODIx/MS5qcGc",
+      "description": "5G WiFi on the go."
+    },
+    {
+      "id": "net-004",
+      "name": "D-Link DWA-X1850 WiFi 6 USB Adapter",
+      "category": "networking",
+      "price": 3200,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/Pf6EZ3UBGy5Q_FXdPqOvX2N1TkiHidfVw3IGbsXZM4Y/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kbGlu/ay5jYS9jZG4vc2hv/cC9wcm9kdWN0cy9E/V0EtMTgyLTJfMTRk/YWZmNDctMzhhYi00/NWY4LTgzMmMtOWFk/ZTZiZTgwMGQ5Lmpw/Zz92PTE2NjE5NzU4/MTcmd2lkdGg9MTk0/Ng",
+      "description": "Easy WiFi 6 upgrade."
+    },
+    {
+      "id": "peri-001",
+      "name": "Logitech G Pro X Superlight Mouse",
+      "category": "peripheral",
+      "price": 11500,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/c5xTRoQtD9qL4l8KXa1eGqVgdH1KAQqc1bUH9fcID3Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/MzF5YlRnUzV5Y0wu/anBn",
+      "description": "Pro-grade wireless mouse."
+    },
+    {
+      "id": "peri-002",
+      "name": "Keychron K2 V2 Mechanical Keyboard",
+      "category": "peripheral",
+      "price": 7500,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/3aPX5oaNS82yOQxSBmNNgtVjzLxALT5FtVN_kMQEZOI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jcmVk/a2V5cy5jb20vY2Ru/L3Nob3AvZmlsZXMv/S2V5Y2hyb24tSzIt/aG90LXN3YXBwYWJs/ZS13aXJlbGVzcy1t/ZWNoYW5pY2FsLWtl/eWJvYXJkLWZvci1N/YWMtV2luZG93cy1p/T1MtR2F0ZXJvbi1z/d2l0Y2gtYnJvd24t/d2l0aC10eXBlLUMt/UkdCLXdoaXRlLWJh/Y2tsaWdodC1hbHVt/aW51bS1mcmFtZV9h/YjIwM2Q5NC0wYjFk/LTRhNWYtYTFhNy1h/ZWEwYmQyNTA3MTUu/anBnP3Y9MTcwMjQ3/MjkzOCZ3aWR0aD0x/OTQ2",
+      "description": "Compact wireless typing."
+    },
+    {
+      "id": "peri-003",
+      "name": "Razer BlackShark V2 Pro Headset",
+      "category": "peripheral",
+      "price": 13000,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/YHUBkykdu91dS66Tm5R81e-yRGEpyxvDPFNfVDKVBW4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L3JhemVy/L2hlYWRzZXQvcnow/NC0wMzIyMDIwMC1y/M20xL3J6MDQtMDMy/MjAyMDAtcjNtMV8x/LTgwMHg4MDAuanBn",
+      "description": "Immersive wireless audio."
+    },
+    {
+      "id": "peri-004",
+      "name": "SteelSeries Apex Pro TKL Keyboard",
+      "category": "peripheral",
+      "price": 18500,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/Lmi2OZyXjSv3v4xvbZw7JrQIDJlHaXzAhFPoETQgbMQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTFSZnRES2p6SEwu/anBn",
+      "description": "Adjustable actuation switches."
+    },
+    {
+      "id": "peri-005",
+      "name": "Blue Yeti USB Microphone Blackout",
+      "category": "peripheral",
+      "price": 10500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/9fOLB_UWva9AfFoihItV9oW1WHwIdPzxr3taGdfO87c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/MzFxcHpOU3AwTEwu/anBn",
+      "description": "The world's #1 USB mic."
+    },
+    {
+      "id": "peri-006",
+      "name": "Corsair K70 RGB TKL Champion Series",
+      "category": "peripheral",
+      "price": 11000,
+      "stock": 12,
+      "image": "https://imgs.search.brave.com/kthTpx_SffmxuXCBBjkYAyZ0lAApc1GHY72kpaSakzY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL2lt/YWdlcy9nL0V6SUFB/T1N3cm9oaXV0SzIv/cy1sNTAwLmpwZw",
+      "description": "Built for victory."
+    },
+    {
+      "id": "peri-007",
+      "name": "HyperX QuadCast S RGB Mic",
+      "category": "peripheral",
+      "price": 14500,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/KUekC_JmrDqBQCENiVLOS7xaSx6vZm0rFPI57DgygjE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9yb3cu/aHlwZXJ4LmNvbS9j/ZG4vc2hvcC9maWxl/cy9oeXBlcnhfcXVh/ZGNhc3Rfc18xX2Zy/b250LmpwZz92PTE3/Mzc3OTI2NzU",
+      "description": "Stunning RGB style."
+    },
+    {
+      "id": "ram-budget-1",
+      "name": "Zion 4GB DDR3 1600MHz Desktop RAM",
+      "category": "ram",
+      "price": 650,
+      "stock": 120,
+      "image": "https://imgs.search.brave.com/A7AF5Vw72On2pJJGxs-RZ0Qgw_jDwyqQhFDWo7q7BRk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW9nbGl4LmNvbS9w/L1RtM0g0MEh1Q0tq/c3gteHhsYXJnZS5q/cGc",
+      "description": "Very cheap DDR3 memory."
+    },
+    {
+      "id": "ram-mid-1",
+      "name": "Adata XPG Spectrix D50 16GB (8GBx2) DDR4 3200MHz",
+      "category": "ram",
+      "price": 4200,
+      "stock": 45,
+      "image": "https://imgs.search.brave.com/NfQLFXK8waNAH3sQSUJJp-ZbUsDTv6F5S2ig0ETntLU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2FkYXRh/L3JhbS9heDR1MzIw/MDhnMTZhLWR3NTAv/YXg0dTMyMDA4ZzE2/YS1kdzUwXzEtODAw/eDgwMC5qcGc",
+      "description": "Sleek white RGB memory."
+    },
+    {
+      "id": "ram-high-2",
+      "name": "G.Skill Trident Z5 Royal 64GB DDR5 6400MHz",
+      "category": "ram",
+      "price": 32000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/rFRz7nSbwrf0AIBOuCgVelwiGG_riC-Lw1Q0Bw7o2wY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5sZGxjLmNvbS9y/NzA1L2xkL3Byb2R1/Y3RzLzAwLzA2LzE0/LzAwL0xEMDAwNjE0/MDAwOV8wMDA2MTQw/MDMyXzAwMDYxNDAw/NTZfMDAwNjE0MDA1/OS5qcGc",
+      "description": "Luxurious gold leaf design DDR5."
+    },
+    {
+      "id": "cpu-intel-001",
+      "name": "Intel Core i5-14400F 14th Gen",
+      "category": "cpu-intel",
+      "price": 19500,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/BtxG2MkbQi28xDNJyEcaFx9BB3iuklRQ-k-5W0YcJps/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3Byb2Nlc3Nvci9p/bnRlbC9pNS0xNDQw/MGYvaTUtMTQ0MDBm/LWltYWdlLW1haW4u/anBn",
+      "description": "Excellent mid-range efficiency."
+    },
+    {
+      "id": "cpu-intel-002",
+      "name": "Intel Core i7-12700K 12th Gen",
+      "category": "cpu-intel",
+      "price": 26000,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/_QfjaJRjoYAt4G0POAoVaAwhZwzcUNS3rt71y_5XVwE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9JbnRlbENv/cmUxMnRoR2VuaTct/MTI3MDBLVW5sb2Nr/ZWREZXNrdG9wUHJv/Y2Vzc29yLUZyb21U/UFNUZWNoLTAxLmpw/Zz92PTE2MzkzODgz/NjUmd2lkdGg9MTQ0/NQ",
+      "description": "Powerful 12th gen performance."
+    },
+    {
+      "id": "cpu-intel-003",
+      "name": "Intel Celeron G5905 3.5 GHz",
+      "category": "cpu-intel",
+      "price": 3800,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/UYcw5HiIq2pm3IUjPWeQ1XMuTjnvUO16EovsLpJSaoI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5waWNoYXUuY29t/LmJyL21lZGlhL2Nh/dGFsb2cvcHJvZHVj/dC9jYWNoZS8yZjk1/ODU1NTMzMDMyM2U1/MDVlYmE3Y2U5MzBi/ZGYyNy9iL3gvYng4/MDcwMWc1OTA1XzEu/anBn",
+      "description": "Ultra budget CPU for simple tasks."
+    },
+    {
+      "id": "cpu-amd-001",
+      "name": "AMD Ryzen 5 8600G with Radeon 760M",
+      "category": "cpu-amd",
+      "price": 21000,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/cgS8c4XKVtijNRL5wXkDVNZe92zrA2H6qabpCq0QRJA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjE1VFBOLURheUwu/anBn",
+      "description": "Best integrated graphics CPU."
+    },
+    {
+      "id": "cpu-amd-002",
+      "name": "AMD Ryzen 3 3200G with Vega 8",
+      "category": "cpu-amd",
+      "price": 7500,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/zuEZT9s-luRFOuvAr_CQYwDG7mNoacD7SK-p9FhVP7k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3Byb2Nlc3Nvci9h/bWQvcnl6ZW4tMy0z/MjAwZy8zMjAwZy0t/KDEpLmpwZw",
+      "description": "Budget gaming start."
+    },
+    {
+      "id": "gpu-mid-1",
+      "name": "NVIDIA GeForce RTX 4060 Ti 8GB",
+      "category": "gpu",
+      "price": 38500,
+      "stock": 30,
+      "image": "https://imgs.search.brave.com/r4udhJdlLrBTMw3Cw7uQFOyQ1OWHnB_daZ0D-_k8x2s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzFRZzJhUEN3dkwu/anBn",
+      "description": "Efficient 1080p high refresh gaming."
+    },
+    {
+      "id": "gpu-mid-2",
+      "name": "AMD Radeon RX 7600 8GB",
+      "category": "gpu",
+      "price": 24500,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/M4y68sq91p9yOLYOPoerSc7q0D7oDeV4q1uK-Ct73xA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cHJpbWVhYmdiLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NS8xMC9Bc3JvY2st/QU1ELVJhZGVvbi1S/WC03NjAwLUNoYWxs/ZW5nZXItT0MtOEdC/LUdyYXBoaWMtQ2Fy/ZC1SWDc2MDAtQ0wt/OEdPLmpwZw",
+      "description": "Great value RDNA3 card."
+    },
+    {
+      "id": "gpu-budget-1",
+      "name": "AMD Radeon RX 550 4GB",
+      "category": "gpu",
+      "price": 6500,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/DAF5WI8HZGmT_HSF4_QwzHlMpHp5jYGKiYPcVmW_hhI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L2dyYXBoaWNzJTIw/Y2FyZC9hc3JvY2sv/cGhhbnRvbS1nYW1p/bmctcng1NTAtNGcv/cGhhbnRvbS1nYW1p/bmctcng1NTAtNGct/aW1hZ2UtbWFpbi5q/cGc",
+      "description": "Entry level graphics for e-sports."
+    },
+    {
+      "id": "ssd-high-2",
+      "name": "Samsung 990 PRO 4TB NVMe SSD",
+      "category": "internal-storage",
+      "price": 32000,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/eV1sBz8lQ-VCAzMRGrnyInYHibLuMjV0Wr85QYjgZdw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjE0dnBoTFotdEwu/anBn",
+      "description": "The fastest 4TB drive available."
+    },
+    {
+      "id": "ssd-mid-1",
+      "name": "Crucial P5 Plus 1TB Gen4 NVMe",
+      "category": "internal-storage",
+      "price": 6800,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/vm68hnuTWGbLFdd7V5dZ9pjLisxTXpl03Ng1SLHcWx8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2NydWNp/YWwvc3NkL2N0MTAw/MHA1cHNzZDgvY3Qx/MDAwcDVwc3NkOC0y/LTU1MHg1NTAuanBn",
+      "description": "Reliable Gen4 speed."
+    },
+    {
+      "id": "hdd-budget-1",
+      "name": "WD Blue 1TB 7200RPM HDD",
+      "category": "internal-storage",
+      "price": 3500,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/YWkUl7ntV9VDVC4LBb61XfVxw1pVGkkK1AAhCbbpFX8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8wMy9XRC1C/TFVFLTFUQi03MjAw/UlBNLmpwZw",
+      "description": "Standard mass storage."
+    },
+    {
+      "id": "mobo-budget-1",
+      "name": "Ant Esports H61M Motherboard",
+      "category": "motherboard",
+      "price": 3500,
+      "stock": 80,
+      "image": "https://imgs.search.brave.com/5yI4S8SkPfLWZIy4M0hr3GtrHHraCgivJldgTIDiXDc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aXRodW50ZXJ0ZWNo/LmluL3Byb2R1Y3Qt/aW1hZ2VzL0g2MU1B/RDMtTi0xLndlYnAv/NzE4NDgzMDAwMDA5/NjA0MjUyLzYwMHg2/MDA",
+      "description": "Simple board for old Intel CPUs."
+    },
+    {
+      "id": "mobo-mid-1",
+      "name": "ASUS TUF Gaming B650-Plus WiFi",
+      "category": "motherboard",
+      "price": 19500,
+      "stock": 30,
+      "image": "https://imgs.search.brave.com/bHsn5Kq-DOBaX1keU_n56z71dLVBbdNNfYeHaWUQU3E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8xMi9hc3Vz/LXR1Zi1nYW1pbmct/YjY1MC1wbHVzLXdp/ZmktMDctbWluLmpw/Zw",
+      "description": "Durable AM5 gaming board."
+    },
+    {
+      "id": "case-budget-1",
+      "name": "Consistent Mini Tower Case",
+      "category": "case",
+      "price": 1200,
+      "stock": 150,
+      "image": "https://imgs.search.brave.com/7yL9DoTNiiIc3V5cANGJAyNkI1-jDLTPU_KuqDsloFs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly81Lmlt/aW1nLmNvbS9kYXRh/NS9TRUxMRVIvRGVm/YXVsdC8yMDI0Lzcv/NDM2MDQyMTM0L1hC/L0dYL0ZZLzE0MTcz/NzcyNS8yMDAxLWNv/bnNpc3RlbnQtaW5m/ZXJuby1nYW1pbmct/Y2FiaW5ldC0xMDAw/eDEwMDAuanBn",
+      "description": "Compact office case."
+    },
+    {
+      "id": "case-mid-1",
+      "name": "Deepcool Matrexx 55 V3 Mesh",
+      "category": "case",
+      "price": 4500,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/UkGlP5RbscYHBDemqcdJ_Fzn6KY2fdMZDF4uXZy1_b4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvREVFUENPT0wt/TUFUUkVYWC01NS1W/My1BREQtUkdCLVdI/SVRFLUNBQklORVQt/MS0xLndlYnA",
+      "description": "Great airflow mid-tower."
+    },
+    {
+      "id": "smps-mid-1",
+      "name": "Deepcool PK550D 550W 80+ Bronze",
+      "category": "smps",
+      "price": 3400,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/svpTbCItwOk0ZxBHSH1GwlAIPAa4588ddrh81ASuJRM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9ERUVQQ09P/TF9QSzU1MERfNTUw/V19TTVBTX2Zyb21f/dHBzdGVjaC5pbl9t/YWluLmpwZz92PTE2/NjMwNTQxNjAmd2lk/dGg9MTQ0NQ",
+      "description": "Reliable bronze power."
+    },
+    {
+      "id": "smps-high-2",
+      "name": "EVGA SuperNOVA 1300 G+",
+      "category": "smps",
+      "price": 21000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/8CzLdFTMoZuKqf1RmiYFzVzKezYRhTvgODZGL93ig4A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9j/ZG4tY2dpL2ltYWdl/L3dpZHRoPTUwMCxo/ZWlnaHQ9NTAwLHF1/YWxpdHk9NzUvaW1h/Z2UvY2F0YWxvZy9z/bXBzL2V2Z2EvMjIw/LWdwLTEzMDAteDEv/MjIwLWdwLTEzMDAt/eDEtaW1hZ2UtMS53/ZWJw",
+      "description": "Massive power for heavy systems."
+    },
+    {
+      "id": "mobo-budget-2",
+      "name": "Consistent H81 Motherboard",
+      "category": "motherboard",
+      "price": 2800,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/QLIJZEklX65BDI7pp-GrttWoaeIXgpcWYg8Ax9QlINc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zaG9w/LmNvbnNpc3RlbnQu/aW4vY2RuL3Nob3Av/ZmlsZXMvSDgxLmpw/Zz92PTE3NjgwMzQy/OTkmd2lkdGg9MTA4/MA",
+      "description": "Ideal for budget i3/i5 builds."
+    },
+    {
+      "id": "mobo-mid-2",
+      "name": "MSI B450M-A PRO MAX",
+      "category": "motherboard",
+      "price": 5500,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/c34KOqWbC6hCmlmlwTEI6X8HU1sbtCTtfzX5bXYmPgo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdXBy/ZW1laXRtYWxsLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/My8xMS80LTgucG5n",
+      "description": "Great value AM4 board."
+    },
+    {
+      "id": "mobo-high-1",
+      "name": "ASUS ROG STRIX Z790-E GAMING WIFI",
+      "category": "motherboard",
+      "price": 48000,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/sWIl7_jwnBtFDGAwkE_zxHoiWxV8W4nuxqxnEDDZQpk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9j/ZG4tY2dpL2ltYWdl/L3dpZHRoPTUwMCxo/ZWlnaHQ9NTAwLHF1/YWxpdHk9NzUvaW1h/Z2UvY2F0YWxvZy9t/b3RoZXJib2FyZC9B/U1VTL3JvZy1zdHJp/eC16NzkwLWUtZ2Ft/aW5nLXdpZmkvcm9n/LXN0cml4LXo3OTAt/ZS1nYW1pbmctd2lm/aS1pbWFnZS1tYWlu/LmpwZw",
+      "description": "Elite tier Intel motherboard."
+    },
+    {
+      "id": "smps-mid-2",
+      "name": "Ant Esports VS500L Power Supply",
+      "category": "smps",
+      "price": 1800,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/3zeI_Z2E0iooe6jkS_W11YFreyOlmyYwaVaeJ7cIwL4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8wMi9BbnQt/RXNwb3J0cy1BbnQt/RXNwb3J0cy1WUzUw/MEwtNC5qcGc",
+      "description": "Basic reliable power."
+    },
+    {
+      "id": "smps-high-3",
+      "name": "Corsair AX1600i 1600W Titanium",
+      "category": "smps",
+      "price": 55000,
+      "stock": 2,
+      "image": "https://imgs.search.brave.com/WLPDLa_L7YE-zC2MF9zjvfISmIWGDpT14vV0u9ZzVvA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y29vbG1vZC5jb20v/aW1hZ2VzL3Byb2R1/Y3QvbGFyZ2UvUFJP/RC0wMTcwOTNfMi5q/cGc_dj0xNzczNTg5/NzQ2",
+      "description": "The absolute best PSU in existence."
+    },
+    {
+      "id": "case-mid-2",
+      "name": "Ant Esports ICE-130AG Cabinet",
+      "category": "case",
+      "price": 3200,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/Bcb3tuhtOs0pJFkh73z_4AjQGeFjgsVfWPW8K7uMO3M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8wMi9BbnQt/RXNwb3J0cy1JQ0Ut/MTMwQUctMy5qcGc",
+      "description": "Affordable RGB gaming case."
+    },
+    {
+      "id": "case-high-2",
+      "name": "Fractal Design Torrent White",
+      "category": "case",
+      "price": 18500,
+      "stock": 6,
+      "image": "https://imgs.search.brave.com/x8gdJ-pPuOIHKrMVDZ7Rf7BAShOSidYZv95TVwlIq1U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L2NhYmluZXQvZnJh/Y3RhbC1kZXNpZ24v/ZmQtYy10b3IxYy0w/My9mZC1jLXRvcjFj/LTAzLWltYWdlLTE1/LmpwZw",
+      "description": "Legendary airflow performance."
+    },
+    {
+      "id": "mon-mid-2",
+      "name": "Samsung 27\" Odyssey G5 Gaming",
+      "category": "monitor",
+      "price": 21500,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/U8-x64kRs2pit6d5EZyIHnVNYtTIdznYo7APtxhbY3w/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtbmEuc3NsLWlt/YWdlcy1hbWF6b24u/Y29tL2ltYWdlcy9J/Lzgxb3dkQjhYUlVM/LmpwZw",
+      "description": "1440p 144Hz curved gaming."
+    },
+    {
+      "id": "mon-budget-2",
+      "name": "LG 19\" Office Monitor HD",
+      "category": "monitor",
+      "price": 4500,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/v8WKFDY9kX6lhFUed0QT6EIkKGZD40dtwT0mMVTuLew/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/ODEwQ3BOcjU0Zkwu/anBn",
+      "description": "Budget office display."
+    },
+    {
+      "id": "cpu-budget-3",
+      "name": "AMD Athlon 3000G Tray (No Cooler)",
+      "category": "cpu-amd",
+      "price": 3200,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/WHmGHL3qAWnQ9SsYTQNlr4jRGz3i2ldMsh_SV7MN0kk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDEta0lSU1NnMkwu/anBn",
+      "description": "Cheapest way to get a PC running."
+    },
+    {
+      "id": "gpu-budget-2",
+      "name": "NVIDIA GeForce GT 1030 2GB",
+      "category": "gpu",
+      "price": 7200,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/dQLYaM7XJQZdcVVUg7PZKAhrSaQ82Rdm94mha8df8vg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dGhldmFsdWVzdG9y/ZS5pbi9pbWFnZS9j/YWNoZS9jYXRhbG9n/LzIwMjAvR3JhcGhp/Y3MtQ2FyZC96b3Rh/Yy1ndC0xMDMwLTJn/Yi1nZGRyNS0xLTEw/MDB4MTAwMC5qcGc",
+      "description": "Budget 1080p video output."
+    },
+    {
+      "id": "ram-budget-2",
+      "name": "Crucial 4GB DDR4 2666MHz RAM",
+      "category": "ram",
+      "price": 1100,
+      "stock": 150,
+      "image": "https://imgs.search.brave.com/Q1k3m_TgAw4vQ_E7Lz1dDB8nKVB0_rZog0kccyVQGs4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dGhldmFsdWVzdG9y/ZS5pbi9pbWFnZS9j/YWNoZS9jYXRhbG9n/LzIwMjEvUmFtL0Ny/dWNpYWwvNEdCLWRk/cjQtMjY2Nm1oei1s/YXB0b3AtMS0xMDAw/eDEwMDAuanBn",
+      "description": "Standard DDR4 office RAM."
+    },
+    {
+      "id": "ram-high-3",
+      "name": "TeamGroup T-Force XTREEM ARGB 32GB",
+      "category": "ram",
+      "price": 16500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/AMiHxOvgI-R4l8kLasO6XjVxIcFyjN5O6pSXEEtu430/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWh0/YWJyb3RoZXJzLmlu/L2Nkbi9zaG9wL2Zp/bGVzL1RGMTNENDMy/RzM2MDBIQzE4SkRD/MDEtdGVhbS10LWZv/cmNlLXh0cmVlbS1h/cmdiLTMyZ2ItMngx/NmdiLTM2MDBtaHot/Y2wxOC1kZHI0LXdo/aXRlLXByb2R1Y3Qx/LTIuanBnP3Y9MTc1/Nzg3MDg2MiZ3aWR0/aD0xNDQ1",
+      "description": "Award winning high-speed RAM."
+    },
+    {
+      "id": "ssd-budget-2",
+      "name": "Consistent 256GB SATA SSD",
+      "category": "internal-storage",
+      "price": 1450,
+      "stock": 80,
+      "image": "https://imgs.search.brave.com/iGU2eMPsIbeaa5sIy09OKkDsnc4_1ZDdGflqpdEamHE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4y/LnpvaG9lY29tbWVy/Y2UuY29tL3Byb2R1/Y3QtaW1hZ2VzL0Nv/bnNpc3RlbnQrMjU2/K2diK3NzZCtmdi5q/cGcvMTcyMTM4MDAw/MDAwMDE5MjEyNC82/MDB4NjAwP3N0b3Jl/ZnJvbnRfZG9tYWlu/PXd3dy5tZW5kZWQu/aW4",
+      "description": "Solid budget boot drive."
+    },
+    {
+      "id": "gpu-008",
+      "name": "NVIDIA GeForce RTX 4080 Super",
+      "category": "gpu",
+      "price": 105000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/YCEg620Tme28F8pD8U_Rqkod8JqvXVLQpYxLI0iaKE4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/ODFyQ1padmtJVkwu/anBn",
+      "description": "Supercharged performance for 4K."
+    },
+    {
+      "id": "gpu-009",
+      "name": "AMD Radeon RX 7900 GRE",
+      "category": "gpu",
+      "price": 58000,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/H8lxAWu17glUWkAPREsHp9VilkO8qJL4rZjmY_Ox_qc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vY29tcHV0/ZWNoc3RvcmUuaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjQv/MDMvcng3OTAwZ3Jl/LU5pdHJvLWltYWdl/LW1haW4tNjAweDYt/MS5qcGc_Zml0PTYw/MCw2MDAmc3NsPTE",
+      "description": "Excellent 1440p value."
+    },
+    {
+      "id": "cpu-high-2",
+      "name": "Intel Core i9-14900KS",
+      "category": "cpu-intel",
+      "price": 72000,
+      "stock": 3,
+      "image": "https://imgs.search.brave.com/1zqg7qpMQ9fCWauaolrVkwATS47E2_ALGfGe3VRWwmQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2ludGVs/L3Byb2Nlc3Nvci9i/eDgwNzE1MTQ5MDBr/cy9ieDgwNzE1MTQ5/MDBrcy0xLTU1MHg1/NTAuanBn",
+      "description": "Special edition peak performance."
+    },
+    {
+      "id": "cpu-mid-3",
+      "name": "AMD Ryzen 7 8700G",
+      "category": "cpu-amd",
+      "price": 32000,
+      "stock": 12,
+      "image": "https://imgs.search.brave.com/OVCW8C7VgGTj-g6f-y3RQDRPdiea8NYgY4gqPLeurqM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3Byb2Nlc3Nvci9h/bWQvcnl6ZW4tNy04/NzAwZy9yeXplbi03/LTg3MDBnLWltYWdl/LTBtYWluLmpwZw",
+      "description": "Best-in-class integrated graphics."
+    },
+    {
+      "id": "mon-high-2",
+      "name": "Samsung Odyssey Neo G8 32\"",
+      "category": "monitor",
+      "price": 85000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/oR4x8Gw0PVHR7ztR00s8RnAuJnMZfbNFZkDN7tObr7M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9maWxl/cy8xXzQ0OTZlMTBl/LWI2NjItNDIxZS1i/NjhiLTE0MGU1ZDI2/NjA4Mi53ZWJwP3Y9/MTc3MTU3MTI5NyZ3/aWR0aD0xNDQ1",
+      "description": "4K 240Hz Mini-LED excellence."
+    },
+    {
+      "id": "mon-mid-3",
+      "name": "LG UltraGear 27GR93U 4K 144Hz",
+      "category": "monitor",
+      "price": 52000,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/uZAs9sgGwZHS0tta3MhexaA8yJBxbqjAps_IEXojN3M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/OTFLQ0ttZmdDb0wu/anBn",
+      "description": "Crisp 4K high refresh gaming."
+    },
+    {
+      "id": "peri-008",
+      "name": "Razer Huntsman V3 Pro TKL",
+      "category": "peripheral",
+      "price": 19500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/eAfsIitqfeThMMGFMGoG_bHZpY_5wkbtkSF_PKRc4F4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvQ09SU0FJUi1L/NjAtUkdCLVBSTy1N/RUNIQU5JQ0FMLUdB/TUlORy1LRVlCT0FS/RC0xLTEtNjAweDYw/MC53ZWJw",
+      "description": "Analog optical switches."
+    },
+    {
+      "id": "peri-009",
+      "name": "Logitech G502 X Plus Wireless",
+      "category": "peripheral",
+      "price": 14000,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/iJecGoHFNzj-mTbmT_QzzGNMLCOv8PuRK7wMNFGvX8s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9maWxl/cy9Mb2dpdGVjaF9H/NTAyX1hfUExVU19M/SUdIVFNQRUVEX1dp/cmVsZXNzX1JHQl9H/YW1pbmdfTW91c2Vf/LV9XaGl0ZV8tdHBz/dGVjaC5pbi53ZWJw/P3Y9MTc2MDYwNzc2/MCZ3aWR0aD0xNDQ1",
+      "description": "Iconic mouse evolved."
+    },
+    {
+      "id": "case-005",
+      "name": "Be Quiet! Shadow Base 800 FX",
+      "category": "case",
+      "price": 16000,
+      "stock": 6,
+      "image": "https://imgs.search.brave.com/EkyL-BI_Ka1S3mf19fRytsanIDGRojfKZhX7OzM0Ifo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9nemhs/cy5hdC9waXgvMTQv/ZDAvMTRkMDJiY2E4/NjRiNzQ4My1uLndl/YnA",
+      "description": "Premium silent airflow."
+    },
+    {
+      "id": "case-006",
+      "name": "NZXT H9 Elite Dual-Chamber",
+      "category": "case",
+      "price": 21000,
+      "stock": 4,
+      "image": "https://imgs.search.brave.com/I7RiJHyuP7ZM3rPrX730plIdokmgjMnROmZ8MjPqgNw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL2lt/YWdlcy9nL3M4Z0FB/ZVN3SHh0bnBtRkYv/cy1sNTAwLmpwZw",
+      "description": "Panoramic glass showcase."
+    },
+    {
+      "id": "mobo-high-2",
+      "name": "MSI MEG Z790 ACE",
+      "category": "motherboard",
+      "price": 62000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/OIIcJCPcnEhz2QXAWFT0hD3rCP75N285BG_ewNrgxgU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGNzdHVkaW8uaW4v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDEvTXNpLU1lZy1a/NzkwLUFjZS1Nb3Ro/ZXJib2FyZC0zLTEu/d2VicA",
+      "description": "Robust power for Intel 14th Gen."
+    },
+    {
+      "id": "mobo-mid-3",
+      "name": "Gigabyte X670E AORUS Master",
+      "category": "motherboard",
+      "price": 45000,
+      "stock": 7,
+      "image": "https://imgs.search.brave.com/qHyq7zxzDIdQhhw7fYahsdbO8iPMgDt7Ux0H2gnc1pw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5sZGxjLmNvbS9y/NzA1L2xkL3Byb2R1/Y3RzLzAwLzA1Lzk4/LzAyL0xEMDAwNTk4/MDIwMy5qcGc",
+      "description": "Elite AM5 feature set."
+    },
+    {
+      "id": "cool-006",
+      "name": "Corsair iCUE H150i Elite LCD XT",
+      "category": "cooler",
+      "price": 24000,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/0pWCOb8uhsOyzce6ve0JxOs9wbn8nEDd_hm0iJkwHzc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8wMy9DT1JT/QUlSLUlDVUUtSDE1/MEktRUxJVEUtTENE/LVhULTEuanBn",
+      "description": "LCD screen liquid cooling."
+    },
+    {
+      "id": "smps-high-4",
+      "name": "Seasonic Prime TX-1000 Titanium",
+      "category": "smps",
+      "price": 32000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/3-eNllTAHkyZ0LZQR_dNc8pT9ajO8W1kUPUqrtdyMOs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtY2RuLnVidXku/cWEvNjZhNjg0Y2Q2/MTZlNzU3M2I0NGNk/NmU5LXNlYXNvbmlj/LXByaW1lLXR4LTEw/MDAtMTAwMHctODAu/anBn",
+      "description": "Highest efficiency 1000W power."
+    },
+    {
+      "id": "peri-010",
+      "name": "Elgato Stream Deck MK.2",
+      "category": "peripheral",
+      "price": 13500,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/An7LVjjBbE6EWPZ6IQVarXsxDXCxX9oP0KGlCUKJoXE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jY2lt/ZzEuY2FuYWRhY29t/cHV0ZXJzLmNvbS9Q/cm9kdWN0cy8yMzEv/MTQ3My8yMTQ2MjIv/NTc3MjkuanBn",
+      "description": "Advanced streaming control."
+    },
+    {
+      "id": "laptop-001",
+      "name": "Premium Creator Laptop 16\"",
+      "category": "peripheral",
+      "price": 185000,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&auto=format&fit=crop&q=60",
+      "description": "Stunning 4K OLED display."
+    },
+    {
+      "id": "desk-001",
+      "name": "Ergonomic Standing Desk",
+      "category": "peripheral",
+      "price": 35000,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1593640495253-23196b27a87f?w=500&auto=format&fit=crop&q=60",
+      "description": "Motorized height adjustment."
+    },
+    {
+      "id": "chair-001",
+      "name": "Pro Gaming Chair Elite",
+      "category": "peripheral",
+      "price": 28000,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1598331668615-d04b8b549320?w=500&auto=format&fit=crop&q=60",
+      "description": "Ultimate lumbar support."
+    },
+    {
+      "id": "headset-002",
+      "name": "Audiophile Studio Headphones",
+      "category": "peripheral",
+      "price": 42000,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60",
+      "description": "Reference grade audio."
+    },
+    {
+      "id": "mon-high-3",
+      "name": "Ultra-Wide 49\" Curved Monitor",
+      "category": "monitor",
+      "price": 95000,
+      "stock": 3,
+      "image": "https://images.unsplash.com/photo-1527443224150-54a51e6ba836?w=500&auto=format&fit=crop&q=60",
+      "description": "Immersive super ultrawide gaming."
+    },
+    {
+      "id": "cpu-budget-30k",
+      "name": "AMD Ryzen 5 5500GT (Intergrated Graphics)",
+      "category": "cpu-amd",
+      "price": 9500,
+      "stock": 25,
+      "image": "https://imgs.search.brave.com/tsnWQ9cTVF43EjmGjFtDjYR898nVZY9Iok_6jlz-pkU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L3Byb2Nlc3Nvci9h/bWQvMTAwLTEwMDAw/MTQ4OWJveC9yeXpl/bi01LTU1MDBndC1p/bWFnZS1tYWluLmpw/Zw",
+      "description": "6 Cores, 12 Threads with powerful Radeon graphics."
+    },
+    {
+      "id": "mobo-budget-30k",
+      "name": "ASrock B450M-HDV R4.0 Motherboard",
+      "category": "motherboard",
+      "price": 4800,
+      "stock": 30,
+      "image": "https://imgs.search.brave.com/Y5aBai7rdNBfAn19bOc3htBhU5dNbPXSUY1xGXS-zJE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2Fzcm9j/ay9tb3RoZXJib2Fy/ZC9iNDUwbS1oZC12/JTIwci00LTAvYjQ1/MG0taGQtdiUyMHIt/NC0wLTEtNTUweDU1/MC5qcGc",
+      "description": "Reliable AM4 foundation for budget builds."
+    },
+    {
+      "id": "ram-budget-30k",
+      "name": "Crucial 16GB (2x8GB) DDR4 3200MHz",
+      "category": "ram",
+      "price": 3200,
+      "stock": 50,
+      "image": "https://imgs.search.brave.com/-tblVtO26dsD15Tm9Q1LUeYrE-H52PmLuA2hjop2GD4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dHBzdGVjaC5pbi9j/ZG4vc2hvcC9wcm9k/dWN0cy9tYWluaW1h/Z2U2XzIyMDM1NzA0/LTI1YmYtNGQzOS04/Yzc3LWUxNjk1OTA0/ZGYyNi5qcGc_dj0x/NjQ5MzI5NzczJndp/ZHRoPTE0NDU",
+      "description": "Dual channel memory for peak performance."
+    },
+    {
+      "id": "ssd-budget-30k",
+      "name": "Consistent 512GB NVMe M.2 SSD",
+      "category": "internal-storage",
+      "price": 2800,
+      "stock": 40,
+      "image": "https://imgs.search.brave.com/2NgNUG2tDfHlHp7Mh9NmNIIGLeDvP7zp9d8ZMCpyquM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly81Lmlt/aW1nLmNvbS9kYXRh/NS9TRUxMRVIvRGVm/YXVsdC8yMDIzLzkv/MzQ4MTA3MzUyL0hU/L0FXL09LLzQ1NjQy/OTcwL2NvbnNpc3Rl/bnQtbnZtZS1zc2Qt/NTEyZ2ItMTAwMHgx/MDAwLmpwZw",
+      "description": "Lightning fast boot and loading times."
+    },
+    {
+      "id": "case-budget-30k",
+      "name": "Ant Esports ICE-112 RGB Cabinet",
+      "category": "case",
+      "price": 2900,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/m01hRKwPk9pHyX-a5MQbPe0ocqbhavUc-ziFfq0TJpE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L2NhYmluZXQvYW50/LWVzcG9ydHMvaWNl/LTExMi9pY2UtMTEy/LWltYWdlLTA1Lmpw/Zw",
+      "description": "Stunning RGB airflow design."
+    },
+    {
+      "id": "smps-budget-30k",
+      "name": "Consistent 400W Power Supply",
+      "category": "smps",
+      "price": 1400,
+      "stock": 60,
+      "image": "https://imgs.search.brave.com/GvejzICGy3-Q9S9_SNmY_QfplR5Xbmo0a74_RO_gTPs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/anVzdG9wLmNvbS91/c2VyL3Byb2R1Y3Rz/L2xhcmdlL2NpdC00/MDB3LW1pY3JvLWF0/eC1wc3UtcG93ZXIt/c3VwcGx5LW0tNDAw/dTEtMDEuanBn",
+      "description": "Efficient power for entry gaming rigs."
+    },
+    {
+      "id": "mon-budget-30k",
+      "name": "Consistent 22\" Full HD Monitor",
+      "category": "monitor",
+      "price": 5500,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/g6uFkNJWJAh91YKcaADVH47aujBD0NgeX5S2YzVPWQU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zaG9w/LmNvbnNpc3RlbnQu/aW4vY2RuL3Nob3Av/ZmlsZXMvNF9lYjdl/OTBjOS04NTAyLTRi/ZmYtODBjMi1hNzZj/MjEyNmUzYzguanBn/P3Y9MTc1Mzk1NzAz/MiZ3aWR0aD0yMDAw",
+      "description": "Crisp 1080p visuals for work and play."
+    },
+    {
+      "id": "kb-mouse-budget",
+      "name": "Basic Gaming Keyboard & Mouse Combo",
+      "category": "peripheral",
+      "price": 450,
+      "stock": 100,
+      "image": "https://imgs.search.brave.com/i27R3LQZN18WSa1oyYS9AB6gLu8x7zYlEO_Rf1nHyB8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zaG9w/LmJyb290LmluL2Nk/bi9zaG9wL3Byb2R1/Y3RzL1plYnJvbmlj/c19aZWItVHJhbnNm/b3JtZXJfMV9HYW1p/bmdfS2V5Ym9hcmRf/YW5kX01vdXNlXzU4/MHguanBnP3Y9MTc1/NzMyNjI0NQ",
+      "description": "Ready to play essentials."
+    },
+    {
+      "id": "cpu-mid-5600gt",
+      "name": "AMD Ryzen 5 5600GT Processor",
+      "category": "cpu-amd",
+      "price": 9500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/f_w88lFFdd3zItC0F3Y43QeTFKmX8YSuGmukFS-vInc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dmVkYW50Y29tcHV0/ZXJzLmNvbS9pbWFn/ZS9jYWNoZS9jYXRh/bG9nL2Fzc2V0cy9w/cm9kdWN0L2FtZC9j/cHUvMTAwLTEwMDAw/MTQ4OGJveC8xMDAt/MTAwMDAxNDg4Ym94/LTEtODAweDgwMC5K/UEc",
+      "description": "High performance 6-core processor."
+    },
+    {
+      "id": "mobo-mid-b550m",
+      "name": "MSI B550M PRO-VDH Motherboard",
+      "category": "motherboard",
+      "price": 8800,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/0YVgI_vz1WnJ0jPHnkfJ8dcxGQcQ9vmOQj0-EcdETCc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L21vdGhlcmJvYXJk/L21zaS9iNTUwbS1w/cm8tdmRoLXdpZmkv/YjU1MG0tcHJvLXZk/aC13aWZpLWltYWdl/LTMuanBn",
+      "description": "Professional grade AM4 motherboard."
+    },
+    {
+      "id": "ram-mid-xpg",
+      "name": "XPG GAMMIX D30 16GB RAM",
+      "category": "ram",
+      "price": 3800,
+      "stock": 20,
+      "image": "https://imgs.search.brave.com/rExxMacmYGaLt4aYr0MyMDEn3sp6yQUp6sQlLWfP7-0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zY2xn/YW1pbmcuaW4vd3At/Y29udGVudC91cGxv/YWRzLzIwMjQvMTIv/QWRhdGEtWFBHLUdh/bW1peC1EMzAtOEdC/LUREUjQtMzIwME1I/ei1SZWQtMS0xLndl/YnA",
+      "description": "High speed gaming memory."
+    },
+    {
+      "id": "ssd-mid-sn580",
+      "name": "WD Blue SN580 1TB NVMe SSD",
+      "category": "internal-storage",
+      "price": 6500,
+      "stock": 15,
+      "image": "https://imgs.search.brave.com/02nQIvqX7YeIzZaIxeDF_hq4EzTO3U3k_wMa4Eyj6gg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNC8wNC93ZC1i/bHVlLXNuNTgwLW52/bWUtc3NkLTF0Yi0x/LmpwZw",
+      "description": "Lightning fast GEN4 storage."
+    },
+    {
+      "id": "psu-mid-mwe550",
+      "name": "Cooler Master MWE 550 Bronze",
+      "category": "smps",
+      "price": 4699,
+      "stock": 12,
+      "image": "https://imgs.search.brave.com/p1QKpE9wanQAPKcXeCPX1CEnDCGVbvdR5AXHsIUSs78/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dGhldmFsdWVzdG9y/ZS5pbi9pbWFnZS9j/YWNoZS9jYXRhbG9n/LzIwMjQvQ29vbGVy/LU1hc3Rlci9Qb3dl/ci1TdXBwbHkvbXdl/LTU1MC0xLTEwMDB4/MTAwMC5qcGc",
+      "description": "Reliable 80+ Bronze power."
+    },
+    {
+      "id": "case-mid-ice112",
+      "name": "Ant Esports ICE-112 Cabinet",
+      "category": "case",
+      "price": 2900,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/-f7SrG3PrtcX7xVIn9oNyoPan5RgoxI1WpRqBo_sADs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZXpwenNvbHV0aW9u/cy5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNC8wOS9BbnQt/RXNwb3J0cy1JQ0Ut/MTEyLXdoLTctbWlu/LmpwZw",
+      "description": "Premium airflow with RGB."
+    },
+    {
+      "id": "gpu-mid-rtx4060",
+      "name": "NVIDIA GeForce RTX 4060",
+      "category": "gpu",
+      "price": 29811,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/KXEOEtWzecjzUV2mN0BSMXcTxMxXFzQ0joskZu-cXQ8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTF0K1lpdGktWUwu/anBn",
+      "description": "Ultimate 1080p gaming performance."
+    },
+    {
+      "id": "cpu-elite-9600x",
+      "name": "AMD Ryzen 5 9600X Processor",
+      "category": "cpu-amd",
+      "price": 21000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/FvpQBVdDq-TpV8cIOzVR8kzwpWp1xqrsGwXI1SeQPis/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YW1kLmNvbS9jb250/ZW50L2RhbS9hbWQv/ZW4vaW1hZ2VzL3By/b2R1Y3RzL3Byb2Nl/c3NvcnMvcnl6ZW4v/MjYxMzkwMC1yeXpl/bi01LTk2MDB4Lmpw/Zw",
+      "description": "Cutting edge performance."
+    },
+    {
+      "id": "gpu-elite-9060xt",
+      "name": "AMD Radeon RX 9060XT 16GB",
+      "category": "gpu",
+      "price": 36000,
+      "stock": 4,
+      "image": "https://imgs.search.brave.com/0UYT9zJ7CIbnF3R0wEP66BHOPR4_Nu5Q-4e8_FJdmLs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NzFJSFpFN3VBY0wu/anBn",
+      "description": "GTA 6 Ready Next-Gen GPU."
+    },
+    {
+      "id": "mobo-elite-b650m",
+      "name": "ASUS Prime B650M-R DDR5",
+      "category": "motherboard",
+      "price": 7500,
+      "stock": 6,
+      "image": "https://imgs.search.brave.com/uA-_StALpMr5ylr0JuyQKOpYo7cJ0nKs6zYLaLU73BY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDFIM25xaUhhakwu/anBn",
+      "description": "Future-proof DDR5 motherboard."
+    },
+    {
+      "id": "ram-elite-gskill",
+      "name": "G.SKILL Ripjaws V 32GB DDR5",
+      "category": "ram",
+      "price": 9800,
+      "stock": 10,
+      "image": "https://imgs.search.brave.com/MX160t41Dwk2cpwYzX7WirnVeMln6wct2u6ayJxcx28/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9p/bWFnZS9jYXRhbG9n/L21lbW9yeS9nJTIw/c2tpbGwvZjUtNjAw/MGozNjM2ZjMyZ3gx/LXJzNWsvZjUtNjAw/MGozNjM2ZjMyZ3gx/LXJzNWstMS5qcGc",
+      "description": "Massive 32GB dual channel memory."
+    },
+    {
+      "id": "ssd-elite-p3",
+      "name": "Crucial P3 1TB NVMe SSD",
+      "category": "internal-storage",
+      "price": 5000,
+      "stock": 12,
+      "image": "https://imgs.search.brave.com/Jf0ld7KuTvCxaQq7SM8rN3IgxPdjLgnbAr6jcDpV6ns/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92aXNo/YWxwZXJpcGhlcmFs/cy5jb20vY2RuL3No/b3AvZmlsZXMvNTFu/blpfY3ppWUwuX1NM/MTA4MF84NjYwMDgw/YS1kNGU5LTQyMzkt/YTQ4Mi1iZjFmMzNm/NGU1NTEuanBnP3Y9/MTc2MjE3MjY3NSZ3/aWR0aD0xNDQ1",
+      "description": "High speed storage."
+    },
+    {
+      "id": "cooler-elite-v4",
+      "name": "Cooler Master V4 Alpha 3DHP",
+      "category": "cpu-cooler",
+      "price": 3000,
+      "stock": 8,
+      "image": "https://imgs.search.brave.com/LtDEQnp6UvzYd-T-KjePsbGYyLk6oyTEKvsPDJ2__YU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZGNv/bXB1dGVycy5pbi9j/ZG4tY2dpL2ltYWdl/L3dpZHRoPTUwMCxo/ZWlnaHQ9NTAwLHF1/YWxpdHk9NzUvaW1h/Z2UvY2F0YWxvZy9j/cHUlMjBjb29sZXIv/Y29vbGVyJTIwbWFz/dGVyL21hei10Mmhw/LTIxN3BrLXIxL21h/ei10MmhwLTIxN3Br/LXIxLTEud2VicA",
+      "description": "Ultimate cooling performance."
+    },
+    {
+      "id": "psu-elite-cx750",
+      "name": "Corsair CX750 750W PSU",
+      "category": "smps",
+      "price": 6000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/ZgQOJOTwKD4lhVdU56IqVLZbh_QdLk9_0lDU9ZEilU8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2Nhbi5jby51ay9p/bWFnZXMvcHJvZHVj/dHMveGxhcmdlLzM1/NTc2NTEteGwtZC5q/cGc",
+      "description": "Reliable high-wattage power."
+    },
+    {
+      "id": "case-elite-forge",
+      "name": "MSI PRO FORGE M050A Cabinet",
+      "category": "case",
+      "price": 3000,
+      "stock": 5,
+      "image": "https://imgs.search.brave.com/8G7z_37NbxG2OlwYsQfv4nxVzvak374Qj6_Cr5urZbY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bW9keGNvbXB1dGVy/cy5jb20vbW9keC8x/NzUzNzAxNTM2ODc4/LUZyYW1lLTUtNzEt/MS5wbmc",
+      "description": "Elite airflow and space."
+    }
+  ],
+  "sth_inquiries": [
+    {
+      "id": "inq-1774417053407",
+      "timestamp": "2026-03-25T05:37:33.409Z",
+      "customerId": "loki@gmail.com",
+      "customer": {
+        "name": "Loki",
+        "email": "loki@gmail.com",
+        "phone": "7200730557",
+        "pin": "631456",
+        "city": "Chennai",
+        "landmark": "",
+        "address": "Apparao ",
+        "paymentMethod": "cod"
+      },
+      "product": {
+        "id": "ram-003",
+        "name": "Kingston Fury Beast 8GB DDR4 3200MHz",
+        "category": "ram",
+        "price": 2100,
+        "stock": 100,
+        "image": "https://imgs.search.brave.com/muuv001iK3e_0MRQRQhgY-yWkwGzL0nO9TnA-vcyUlc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9iaXp3/ZWIuZGt0Y2RuLm5l/dC8xMDAvMzI5LzEy/Mi9wcm9kdWN0cy9m/dXJ5LWJlYXN0LWRk/cjQtYmxhY2stMDIt/MDY4ZjA4M2UtMDky/ZS00ODM3LThmY2It/ZDFiNjg0MTFkMDFm/LTI2MzgxNjE2LWM4/YWYtNDk3MS05Nzdk/LTZlZDE0ODg3Y2U0/YS1qcGctdi0xNjk1/MDUyOTkzMTY3Lmpw/Zz92PTE3NTg1MjI2/ODQzOTM",
+        "description": "Reliable performance for any build."
+      },
+      "date": "2026-03-25T05:37:33.407Z",
+      "status": "Pending"
+    }
+  ],
+  "sth_sales": [],
+  "sth_current_user": {
+    "id": "u1",
+    "name": "Admin",
+    "email": "admin",
+    "password": "admin",
+    "role": "admin"
+  },
+  "sth_users": [
+    {
+      "id": "u1",
+      "name": "Admin",
+      "email": "admin",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Demo User",
+      "email": "user@demo.com",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "u-1774416998733",
+      "name": "Loki",
+      "email": "loki@gmail.com",
+      "password": "loki123",
+      "role": "user"
+    }
+  ]
+}
